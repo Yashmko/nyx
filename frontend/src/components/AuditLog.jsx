@@ -147,7 +147,7 @@ export default function AuditLog({ audit = [], chainStatus, onVerify }) {
 
                 {tampered && (
                   <span className="flex items-center gap-1 text-xs text-danger shrink-0">
-                    <span aria-hidden="true">\u26a0</span>
+                    <span aria-hidden="true">{'\u26a0'}</span>
                     tampered
                   </span>
                 )}
