@@ -2,7 +2,7 @@
 
 > Watching from the dark.
 
-Nyx is a lightweight, explainable network anomaly detector for low-resource machines. It watches live traffic, scores anomalies in real time, explains why each event was flagged, maps suspicious behavior to MITRE ATT&CK heuristically, and keeps a tamper-evident audit log. Built for demo clarity, honest scope, and low RAM.
+Nyx is a lightweight, explainable network anomaly detector for low-resource machines. It watches live traffic, scores anomalies in real time, explains why each event was flagged, maps suspicious behavior to MITRE ATT&CK heuristically, and keeps a tamper-evident audit log. Built for demo clarity, honest scope, and low RAM machines.
 
 ---
 
